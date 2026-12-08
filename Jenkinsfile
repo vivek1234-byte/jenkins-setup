@@ -8,7 +8,7 @@ pipeline {
 
     environment {
         // CHANGE THESE
-        DOCKERHUB_USER = 'your-dockerhub-username'
+        DOCKERHUB_USER = 'vivekprasad7'
         GIT_REPO_URL   = 'https://github.com/vivek1234-byte/jenkins-setup.git'
 
         IMAGE_NAME     = "${DOCKERHUB_USER}/nginx-student-app"
